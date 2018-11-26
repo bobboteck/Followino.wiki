@@ -10,7 +10,7 @@ In questo Wiki cerceremo di riportare tutte le informazioni utili alla costruzio
 
 
 ## Circuito
-* [Schema elettrico](https://github.com/bobboteck/Followino/wiki/schema-elettrico.md)
+* [Schema elettrico](https://github.com/bobboteck/Followino/wiki/schema-elettrico)
 * Elenco componenti (BOM)
 
 ## Assemblaggio e personalizzazione
